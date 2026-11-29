@@ -1,0 +1,31 @@
+[project]
+name = "belegwerk-cutter"
+version = "0.1.0"
+description = "Pure, deterministic cutting of scholarly papers under Contract C"
+authors = [
+    { name = "Michael Zehetleitner" }
+]
+license = "AGPL-3.0-only"
+requires-python = ">=3.12"
+dependencies = [
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+# no CLI: library only
+
+[project.urls]
+Issues = "https://github.com/michaelzehetleitner/belegwerk-cutter/issues"
+
+[build-system]
+requires = ["uv_build>=0.9.6,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.4",
+]
+
+[tool.ruff]
+extend-exclude = ["docs", "*.md"]
